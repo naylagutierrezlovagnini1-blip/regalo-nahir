@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#A21C2E">
+  <title>Para Nahir ♡</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Gochi+Hand&family=Pinyon+Script&family=Quicksand:wght@400;500;700&family=Special+Elite&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Controles globales -->
+  <button class="volver" id="btnVolver" type="button">← Menú</button>
+
+  <button class="sonido" id="btnSonido" type="button" aria-pressed="false">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4z"/>
+      <path class="sonido__onda" d="M15.5 9a4 4 0 0 1 0 6"/>
+      <path class="sonido__onda" d="M18.5 6.5a8 8 0 0 1 0 11"/>
+      <path class="sonido__cruz" d="M16 9l5 6M21 9l-5 6"/>
+    </svg>
+    <span id="textoSonido">Sonido apagado</span>
+  </button>
+
+  <main>
+
+    <!-- ============ PORTADA ============ -->
+    <section class="pantalla pantalla--inicio is-active" id="portada" aria-label="Portada">
+      <div class="cuerpo portada__cuerpo">
+        <p class="portada__texto">Si te pierdes, búscate en<br>las cosas que amas.</p>
+
+        <button class="portada__libro" id="btnLibro" type="button" aria-label="Abrir el libro y entrar al menú">
+          <img src="assets/libro-abierto.png" alt="">
+        </button>
+      </div>
+    </section>
+
+    <!-- ============ MENÚ DE LIBROS ============ -->
+    <section class="pantalla pantalla--menu" id="menu" aria-labelledby="tituloMenu">
+      <div class="cuerpo">
+        <header class="menu__cabecera">
+          <h1 class="menu__titulo" id="tituloMenu">Elegí una carpeta</h1>
+          <p class="menu__subtitulo">Cada una guarda algo distinto. Tocá para abrirla.</p>
+        </header>
+
+        <nav class="libros" aria-label="Secciones">
+
+          <button class="libro libro--carta" type="button" data-destino="carta">
+            <span class="libro__cuerpo">
+              <svg class="libro__icono" viewBox="0 0 48 48" aria-hidden="true">
+                <rect x="7" y="12" width="34" height="24" rx="2"/>
+                <path d="M7 14l17 12 17-12"/>
+              </svg>
+              <span class="libro__nombre">Carta</span>
+              <span class="libro__frase">para leer despacio</span>
+            </span>
+            <span class="libro__hojas" aria-hidden="true"></span>
+            <span class="libro__marca" aria-hidden="true"></span>
+          </button>
+
+          <button class="libro libro--frases" type="button" data-destino="frases">
+            <span class="libro__cuerpo">
+              <svg class="libro__icono" viewBox="0 0 48 48" aria-hidden="true">
+                <text x="24" y="40" text-anchor="middle" font-family="Pinyon Script, cursive" font-size="44" fill="currentColor" stroke="none">“</text>
+              </svg>
+              <span class="libro__nombre">Frases</span>
+              <span class="libro__frase">palabras prestadas</span>
+            </span>
+            <span class="libro__hojas" aria-hidden="true"></span>
+            <span class="libro__marca" aria-hidden="true"></span>
+          </button>
+
+          <button class="libro libro--musica" type="button" data-destino="musica">
+            <span class="libro__cuerpo">
+              <svg class="libro__icono" viewBox="0 0 48 48" aria-hidden="true">
+                <circle cx="24" cy="24" r="16"/>
+                <circle cx="24" cy="24" r="5"/>
+              </svg>
+              <span class="libro__nombre">Música</span>
+              <span class="libro__frase">tres canciones</span>
+            </span>
+            <span class="libro__hojas" aria-hidden="true"></span>
+            <span class="libro__marca" aria-hidden="true"></span>
+          </button>
+
+          <button class="libro libro--sorpresa" type="button" data-destino="sorpresa">
+            <span class="libro__cuerpo">
+              <svg class="libro__icono" viewBox="0 0 48 48" aria-hidden="true">
+                <path d="M7 37l3-10L30 7l7 7-20 20-10 3z"/>
+                <path d="M26 11l7 7"/>
+              </svg>
+              <span class="libro__nombre">Sorpresa</span>
+              <span class="libro__frase">kit de emergencia</span>
+            </span>
+            <span class="libro__hojas" aria-hidden="true"></span>
+            <span class="libro__marca" aria-hidden="true"></span>
+          </button>
+
+        </nav>
+
+        <p class="menu__pie">Abriste las cuatro. Volvé cuando quieras ♡</p>
+      </div>
+    </section>
+
+    <!-- ============ CARTA ============ -->
+    <section class="pantalla pantalla--carta" id="carta" aria-labelledby="tituloCarta">
+      <div class="cuerpo carta__cuerpo">
+
+        <div class="carta__columna carta__columna--izq">
+          <h2 class="carta__titulo" id="tituloCarta">Nahir:</h2>
+          <p>Hay personas que tienen una forma muy especial de ver el mundo, y creo que vos sos una de ellas. Quizás sea porque encontrás historias entre las páginas de un libro o porque podés transformar una hoja en blanco en algo completamente tuyo.</p>
+          <p>Me gusta pensar que, así como en los libros, cada persona que conocemos llega a nuestra historia para dejar algo. Y me alegra que vos hayas formado parte de la mía.</p>
+          <img class="carta__perro" src="assets/perro-leyendo.png" alt="" aria-hidden="true">
+        </div>
+
+        <div class="carta__columna carta__columna--derecha">
+          <p>Espero que nunca dejes de leer, de dibujar, de crear y de encontrar belleza en las pequeñas cosas. Que nunca te falten historias por descubrir, ideas por plasmar ni motivos para seguir haciendo lo que te gusta.</p>
+          <p>Gracias por los momentos compartidos, por las risas y por haber sido parte de este año. Ojalá la vida nos siga cruzando en nuevos capítulos y que, aunque cada una tome su propio camino, siempre podamos recordar con cariño esta etapa.</p>
+          <p>No dejes de llenar el mundo con un poquito de todo eso que te hace ser vos.</p>
+          <p class="carta__firma">XOXO — Nay</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ FRASES ============ -->
+    <section class="pantalla pantalla--frases" id="frases" aria-label="Frases">
+      <div class="cuerpo frases__cuerpo">
+
+        <svg class="frases__destello" viewBox="0 0 300 200" aria-hidden="true" focusable="false">
+          <ellipse cx="150" cy="100" rx="142" ry="32" transform="rotate(-16 150 100)"/>
+          <path class="frases__estrella" d="M150 12 Q158 96 288 100 Q158 104 150 188 Q142 104 12 100 Q142 96 150 12 Z"/>
+          <path d="M60 36 l0 14 M53 43 l14 0 M246 150 l0 14 M239 157 l14 0 M250 40 l0 10 M245 45 l10 0"/>
+        </svg>
+
+        <blockquote class="frase frase--1">
+          <p>Un lector vive mil vidas antes de<br>morir, el que no lee, solo vive una.</p>
+          <footer>-George R. R. Martin</footer>
+        </blockquote>
+
+        <img class="frases__conejo" src="assets/conejo-cupido.png" alt="" aria-hidden="true">
+
+        <blockquote class="frase frase--2">
+          <p>Solo con el corazón se puede ver bien;<br>lo esencial es invisible para los ojos.</p>
+          <footer>-El Principito</footer>
+        </blockquote>
+
+      </div>
+    </section>
+
+    <!-- ============ MÚSICA ============ -->
+    <section class="pantalla pantalla--musica" id="musica" aria-labelledby="tituloMusica">
+      <div class="cuerpo musica__cuerpo">
+
+        <div class="disco">
+          <img src="assets/vinilo.png" alt="">
+
+          <svg class="brazo" viewBox="0 0 800 800" aria-hidden="true" focusable="false">
+            <path class="brazo__arco" d="M140 250 A300 300 0 0 1 672 273"/>
+            <path class="brazo__cola" d="M672 273 Q700 380 684 466"/>
+            <circle class="brazo__pivote" cx="672" cy="273" r="24"/>
+            <circle class="brazo__pivote-centro" cx="672" cy="273" r="8"/>
+            <rect class="brazo__cabeza" x="664" y="458" width="42" height="26" rx="5" transform="rotate(12 685 471)"/>
+          </svg>
+
+          <span class="control control--play" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M9 6.5v11l9-5.5z"/></svg>
+          </span>
+          <span class="control control--pausa" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="7" y="6" width="3.5" height="12" rx="1"/><rect x="13.5" y="6" width="3.5" height="12" rx="1"/></svg>
+          </span>
+        </div>
+
+        <div class="playlist">
+          <h2 class="playlist__titulo" id="tituloMusica">PLAYLIST!</h2>
+
+          <ul class="pistas">
+            <li class="pista">
+              <div class="pista__cabecera">
+                <img class="pista__portada" src="assets/portada-books-written.jpg" alt="Portada de Under Achievers Please Try Harder, de Camera Obscura">
+                <div>
+                  <h3 class="pista__titulo">Books Written for Girls</h3>
+                  <p class="pista__artista">Camera Obscura</p>
+                </div>
+              </div>
+              <iframe class="pista__reproductor"
+                src="https://open.spotify.com/embed/track/2sCYf6yJ59ei1t9Bje5tB2"
+                title="Books Written for Girls, de Camera Obscura, en Spotify"
+                loading="lazy"
+                allow="encrypted-media; clipboard-write; picture-in-picture"></iframe>
+            </li>
+
+            <li class="pista">
+              <div class="pista__cabecera">
+                <img class="pista__portada" src="assets/portada-baobabs.jpg" alt="Portada de Begin to Hope, de Regina Spektor">
+                <div>
+                  <h3 class="pista__titulo">Baobabs</h3>
+                  <p class="pista__artista">Regina Spektor</p>
+                </div>
+              </div>
+              <iframe class="pista__reproductor"
+                src="https://open.spotify.com/embed/track/6rk1PaIVSAsrWh2jKAh5pE"
+                title="Baobabs, de Regina Spektor, en Spotify"
+                loading="lazy"
+                allow="encrypted-media; clipboard-write; picture-in-picture"></iframe>
+            </li>
+
+            <li class="pista">
+              <div class="pista__cabecera">
+                <img class="pista__portada" src="assets/portada-nadie-como-tu.jpg" alt="Portada de Lo que te conté mientras te hacías la dormida, de La Oreja de Van Gogh">
+                <div>
+                  <h3 class="pista__titulo">Nadie como tú</h3>
+                  <p class="pista__artista">La Oreja de Van Gogh</p>
+                </div>
+              </div>
+              <iframe class="pista__reproductor"
+                src="https://open.spotify.com/embed/track/4ybdTQiPB5RrbVgRMwlBNk"
+                title="Nadie como tú, de La Oreja de Van Gogh, en Spotify"
+                loading="lazy"
+                allow="encrypted-media; clipboard-write; picture-in-picture"></iframe>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ SORPRESA: BORRAR EL BOCETO ============ -->
+    <section class="pantalla pantalla--sorpresa" id="sorpresa" aria-labelledby="tituloSorpresa">
+      <div class="cuerpo sorpresa__cuerpo">
+
+        <header class="sorpresa__cabecera">
+          <p class="sorpresa__etiqueta">Cuaderno de dibujo</p>
+          <h2 class="sorpresa__titulo" id="tituloSorpresa">Borrá el boceto</h2>
+          <p class="sorpresa__ayuda">Hay un mensaje escondido debajo del lápiz. Pasá la goma para descubrirlo.</p>
+        </header>
+
+        <div class="cuaderno">
+          <div class="cuaderno__pagina">
+            <p class="cuaderno__mensaje" id="mensajeOculto">Si te pierdes, búscate en las cosas que amas.</p>
+            <canvas class="cuaderno__boceto" id="boceto" role="img" aria-label="Boceto a lápiz. Pasá la goma para descubrir el mensaje"></canvas>
+          </div>
+        </div>
+
+        <p class="sorpresa__estado" id="estado" aria-live="polite"></p>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Capa para la lluvia final -->
+  <div class="lluvia" id="lluvia" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
